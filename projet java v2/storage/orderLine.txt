@@ -1,0 +1,13 @@
+1,Pizza,1,11.0
+2,Pizza,2,22.0
+3,CHAPPATI,1,5.0
+3,mlewi,2,8.0
+4,CHAPPATI,5,25.0
+5,kafteji,5,15.0
+6,lablebi,1,6.0
+7,mlewi,1,3.0
+7,lablebi,1,6.0
+8,mlewi,1,3.0
+8,pizza,1,6.0
+9,mlewi,1,3.0
+9,kafteji,1,3.0
